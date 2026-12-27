@@ -23,3 +23,4 @@ test('proto: neighbouring field 116 still works and is independent of 117', () =
     assert.notEqual(decoded.newsletterAdminProfileMessage, null);
     assert.equal(decoded.newsletterAdminProfileMessageV2, null);
 });
+
